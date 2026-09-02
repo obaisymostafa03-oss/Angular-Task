@@ -1,0 +1,15 @@
+<p> {{name}} </p>
+<p> {{Price}} </p>
+<img [src]="imageUrl" width="300">
+
+<p> the count : {{count}} </p>
+<button class="button" (click) = increment()>+</button><br><br><br>
+<button class="button" (click) = decrement()>-</button>
+
+<style>
+ .button{
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 20px;
+ }
+</style>
